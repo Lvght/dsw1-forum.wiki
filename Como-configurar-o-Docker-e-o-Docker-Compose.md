@@ -19,6 +19,8 @@ Se não quiser usar o Intellij, o VSCode também serve.
 
 **Caso seu Windows esteja desatualizado**, recomendo atualizar o quanto antes. E o tutorial acima não serve, você precisa seguir o [guia antigo de como habilitar o WSL2](https://docs.microsoft.com/pt-br/windows/wsl/install-manual).
 
+Existe sempre a chance da virtualização estar desabilitada na sua máquina, o que te forçará a editar essa configuração na BIOS. Não deve ser difícil, mas é uma dor de cabeça adicional.
+
 
 # Rodando o projeto
 
